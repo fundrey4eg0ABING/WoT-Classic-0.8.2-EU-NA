@@ -1,0 +1,10 @@
+{
+    "enabled": true,
+    "region": "auto",
+    "features": {
+        "classic_garage": false,
+        "classic_battle_hud": false,
+        "classic_icons": false,
+        "classic_sounds": false
+    }
+}
